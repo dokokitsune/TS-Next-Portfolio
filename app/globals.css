@@ -9,6 +9,8 @@
   --text-muted: #adb9c9;
   --accent: #8be0c9;
   --accent-hover: #b3efdf;
+  --nix-flake-primary: #7ebae4;
+  --nix-flake-secondary: #5277c3;
   --radius: 16px;
   --content-width: 1120px;
   --nav-height: 5rem;
@@ -19,6 +21,18 @@
   --bs-border-color: var(--border);
   --bs-link-color: var(--accent);
   --bs-link-hover-color: var(--accent-hover);
+}
+
+:root[data-bs-theme="light"] {
+  --nix-flake-primary: #4a7ec7;
+  --nix-flake-secondary: #35589c;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-bs-theme="dark"]) {
+    --nix-flake-primary: #4a7ec7;
+    --nix-flake-secondary: #35589c;
+  }
 }
 
 * {
