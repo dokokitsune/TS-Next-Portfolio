@@ -6,7 +6,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "./globals.css";
 import styles from "./layout.module.css";
 import LayoutNavbar from "./components/navbar";
-import ClusterMeshBackground from "./components/clusterMeshBackground";
+import NixFlakeSnowBackground from "./components/nixFlakeSnowBackground";
 import NvimStatusBar from "./components/nvimStatusBar";
 import Loading from "./loading";
 
@@ -33,7 +33,7 @@ export default function RootLayout({
   return (
     <html lang="en" data-bs-theme="dark">
       <body className={`${inter.className} ${inter.variable} ${jetbrainsMono.variable} ${styles.layoutContainer}`}>
-        <ClusterMeshBackground />
+        <NixFlakeSnowBackground />
         <a href="#main-content" className={styles.skipLink}>Skip to content</a>
         <LayoutNavbar />
         <Suspense fallback={<Loading />}>
